@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="14" viewBox="0 0 1280 14" fill="none" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="line" x1="0" y1="7" x2="1280" y2="7" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <line x1="0" y1="7" x2="1280" y2="7" stroke="url(#line)" stroke-width="1.5" stroke-opacity="0.7"/>
+  <circle cy="7" r="3.5" fill="#22d3ee">
+    <animate attributeName="cx" values="40;1240;40" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="7" r="8" fill="#22d3ee" opacity="0.25">
+    <animate attributeName="cx" values="40;1240;40" dur="10s" repeatCount="indefinite"/>
+  </circle>
+</svg>

@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="Md. Milton Babu — Full Stack Developer and AI Engineer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#050812"/>
+      <stop offset="0.55" stop-color="#0a0f26"/>
+      <stop offset="1" stop-color="#060a18"/>
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="60" y1="130" x2="700" y2="130" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="0.5" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#67e8f9"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="64" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.5" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="termGrad" x1="770" y1="60" x2="1220" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#111827" stop-opacity="0.92"/>
+      <stop offset="1" stop-color="#0b1024" stop-opacity="0.92"/>
+    </linearGradient>
+    <radialGradient id="glowPurple" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#06b6d4" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#06b6d4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#94a3b8" stroke-opacity="0.09" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fadeMaskGrad" x1="0" y1="0" x2="0" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0.15"/>
+    </linearGradient>
+    <mask id="fadeMask">
+      <rect width="1280" height="360" fill="url(#fadeMaskGrad)"/>
+    </mask>
+    <filter id="blur40" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+    <filter id="blur8" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <!-- Base -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#grid)" mask="url(#fadeMask)"/>
+
+  <!-- Ambient glows -->
+  <circle cx="170" cy="60" r="230" fill="url(#glowPurple)" filter="url(#blur40)">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="1080" cy="320" r="260" fill="url(#glowCyan)" filter="url(#blur40)">
+    <animate attributeName="opacity" values="1;0.65;1" dur="11s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="640" cy="-40" r="180" fill="url(#glowCyan)" filter="url(#blur40)" opacity="0.5"/>
+
+  <!-- Orbital rings behind terminal -->
+  <g transform="translate(1060 180)" opacity="0.55">
+    <circle r="150" stroke="#8b5cf6" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 10"/>
+    <circle r="110" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="2 8"/>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="26s" repeatCount="indefinite"/>
+      <circle cx="150" cy="0" r="5" fill="#a78bfa"/>
+      <circle cx="150" cy="0" r="10" fill="#a78bfa" opacity="0.25"/>
+      <circle cx="-110" cy="0" r="4" fill="#67e8f9"/>
+      <circle cx="-110" cy="0" r="9" fill="#67e8f9" opacity="0.25"/>
+    </g>
+  </g>
+
+  <!-- Left content -->
+  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+    <text x="64" y="82" font-family="Consolas, 'Courier New', monospace" font-size="17" fill="#67e8f9" letter-spacing="1.5">
+      // HELLO WORLD, I AM
+      <animate attributeName="opacity" values="1;0.35;1" dur="4s" repeatCount="indefinite"/>
+    </text>
+
+    <text x="62" y="158" font-size="62" font-weight="800" fill="url(#nameGrad)" letter-spacing="1.5">MD. MILTON BABU</text>
+
+    <rect x="64" y="180" width="520" height="4" rx="2" fill="url(#accent)">
+      <animate attributeName="width" values="80;520;80" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <text x="64" y="228" font-size="23" font-weight="600" fill="#e2e8f0" letter-spacing="0.4">
+      Full Stack Developer <tspan fill="#8b5cf6">·</tspan> AI Engineer <tspan fill="#22d3ee">·</tspan> LLM / RAG Builder
+    </text>
+
+    <text x="64" y="266" font-family="Consolas, 'Courier New', monospace" font-size="15.5" fill="#94a3b8" letter-spacing="0.6">
+      CS Student @ NCWU, China  <tspan fill="#475569">|</tspan>  Turning ideas into intelligent products
+    </text>
+
+    <!-- Status pill -->
+    <g transform="translate(64 298)">
+      <rect width="318" height="34" rx="17" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35"/>
+      <circle cx="20" cy="17" r="4.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="20" cy="17" r="4.5" fill="#34d399" opacity="0.35">
+        <animate attributeName="r" values="4.5;10;4.5" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0;0.5" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="36" y="22" font-family="Consolas, 'Courier New', monospace" font-size="13.5" fill="#a5f3fc" letter-spacing="0.4">
+        status: building with AI, open to work
+      </text>
+    </g>
+  </g>
+
+  <!-- Terminal card -->
+  <g transform="translate(768 72)">
+    <rect width="452" height="220" rx="16" fill="url(#termGrad)" stroke="#1e293b"/>
+    <rect width="452" height="220" rx="16" stroke="#8b5cf6" stroke-opacity="0.18" stroke-width="1.5"/>
+    <!-- Title bar -->
+    <path d="M0 16C0 7.163 7.163 0 16 0H436C444.837 0 452 7.163 452 16V42H0V16Z" fill="#0b1120"/>
+    <circle cx="24" cy="21" r="6" fill="#f87171"/>
+    <circle cx="46" cy="21" r="6" fill="#fbbf24"/>
+    <circle cx="68" cy="21" r="6" fill="#34d399"/>
+    <text x="226" y="26" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="12.5" fill="#64748b">milton.config.ts</text>
+    <line x1="0" y1="42" x2="452" y2="42" stroke="#1e293b"/>
+
+    <!-- Code lines -->
+    <g font-family="Consolas, 'Courier New', monospace" font-size="14.5">
+      <text x="24" y="72" fill="#c084fc">const <tspan fill="#e2e8f0">milton</tspan> <tspan fill="#67e8f9">=</tspan> <tspan fill="#94a3b8">{</tspan></text>
+      <text x="44" y="98" fill="#7dd3fc">role<tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">"Full Stack + AI Engineer"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="44" y="124" fill="#7dd3fc">stack<tspan fill="#94a3b8">:</tspan> <tspan fill="#94a3b8">[</tspan><tspan fill="#86efac">"React"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#86efac">"Node"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#86efac">"Python"</tspan><tspan fill="#94a3b8">,</tspan> <tspan fill="#86efac">"FastAPI"</tspan><tspan fill="#94a3b8">]</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="44" y="150" fill="#7dd3fc">focus<tspan fill="#94a3b8">:</tspan> <tspan fill="#86efac">"LLMs · RAG · AI Agents"</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="44" y="176" fill="#7dd3fc">shipping<tspan fill="#94a3b8">:</tspan> <tspan fill="#fbbf24">true</tspan><tspan fill="#94a3b8">,</tspan></text>
+      <text x="24" y="202" fill="#94a3b8">}<tspan fill="#94a3b8">;</tspan></text>
+      <rect x="58" y="189" width="9" height="17" fill="#67e8f9">
+        <animate attributeName="opacity" values="1;1;0;0;1" dur="1.15s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+  </g>
+
+  <!-- Corner accents -->
+  <path d="M0 0H72" stroke="#8b5cf6" stroke-width="3"/>
+  <path d="M0 0V72" stroke="#8b5cf6" stroke-width="3"/>
+  <path d="M1280 360H1208" stroke="#22d3ee" stroke-width="3"/>
+  <path d="M1280 360V288" stroke="#22d3ee" stroke-width="3"/>
+  <rect x="0.5" y="0.5" width="1279" height="359" rx="0" stroke="#1e293b" stroke-opacity="0.7"/>
+
+  <!-- Tiny dev glyphs -->
+  <g font-family="Consolas, 'Courier New', monospace" font-size="14" fill="#334155">
+    <text x="1216" y="48" text-anchor="end">&lt;/&gt;</text>
+    <text x="1218" y="336" text-anchor="end" fill="#1e3a5f">{ }</text>
+  </g>
+</svg>
