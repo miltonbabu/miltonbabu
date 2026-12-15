@@ -20,7 +20,7 @@
 
 <img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/divider.svg" alt="" width="100%" />
 
-## <img src="https://img.shields.io/badge/-About%20Me-0D1117?style=flat-square&logo=aboutdotme&logoColor=67e8f9" alt="" /> &nbsp; `$ whoami`
+## 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆 &nbsp; <sub><samp>$ whoami</samp></sub>
 
 ```ts
 const milton = {
@@ -46,7 +46,7 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/divider.svg" alt="" width="100%" />
 
-## <img src="https://img.shields.io/badge/-Tech%20Arsenal-0D1117?style=flat-square&logo=stackshare&logoColor=a78bfa" alt="" /> &nbsp; `$ ls ./skills`
+## 𝙏𝙚𝙘𝙝 𝘼𝙧𝙨𝙚𝙣𝙖𝙡 &nbsp; <sub><samp>$ ls ./skills</samp></sub>
 
 <table align="center">
   <tr>
@@ -103,7 +103,7 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/divider.svg" alt="" width="100%" />
 
-## <img src="https://img.shields.io/badge/-Featured%20Projects-0D1117?style=flat-square&logo=rocket&logoColor=22d3ee" alt="" /> &nbsp; `$ ls ./projects`
+## 𝓕𝓮𝓪𝓽𝓾𝓻𝓮𝓭 𝓟𝓻𝓸𝓳𝓮𝓬𝓽𝓼 &nbsp; <sub><samp>$ ls ./projects</samp></sub>
 
 <table>
   <tr>
@@ -156,7 +156,7 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/divider.svg" alt="" width="100%" />
 
-## <img src="https://img.shields.io/badge/-GitHub%20Stats-0D1117?style=flat-square&logo=github&logoColor=67e8f9" alt="" /> &nbsp; `$ git log --stat`
+## 𝑮𝒊𝒕𝑯𝒖𝒃 𝑺𝒕𝒂𝒕𝒔 &nbsp; <sub><samp>$ git log --stat</samp></sub>
 
 <div align="center">
 
@@ -182,7 +182,7 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/divider.svg" alt="" width="100%" />
 
-## <img src="https://img.shields.io/badge/-Let's%20Connect-0D1117?style=flat-square&logo=handshake&logoColor=a78bfa" alt="" /> &nbsp; `$ ping milton`
+## 𝓛𝓮𝓽'𝓼 𝓒𝓸𝓷𝓷𝓮𝓬𝓽 &nbsp; <sub><samp>$ ping milton</samp></sub>
 
 <div align="center">
 
@@ -195,7 +195,7 @@ I'm always up for interesting projects, research collaborations, or just a good 
 
 <br/><br/>
 
-<i>“First, solve the problem. Then, write the code.”</i>
+“𝑭𝒊𝒓𝒔𝒕, 𝒔𝒐𝒍𝒗𝒆 𝒕𝒉𝒆 𝒑𝒓𝒐𝒃𝒍𝒆𝒎. 𝑻𝒉𝒆𝒏, 𝒘𝒓𝒊𝒕𝒆 𝒕𝒉𝒆 𝒄𝒐𝒅𝒆.”
 
 <br/><br/>
 

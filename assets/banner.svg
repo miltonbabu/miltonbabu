@@ -78,7 +78,7 @@
       <animate attributeName="opacity" values="1;0.35;1" dur="4s" repeatCount="indefinite"/>
     </text>
 
-    <text x="62" y="158" font-size="62" font-weight="800" fill="url(#nameGrad)" letter-spacing="1.5">MD. MILTON BABU</text>
+    <text x="62" y="158" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="700" fill="url(#nameGrad)" letter-spacing="1">MD. MILTON BABU</text>
 
     <rect x="64" y="180" width="520" height="4" rx="2" fill="url(#accent)">
       <animate attributeName="width" values="80;520;80" dur="7s" repeatCount="indefinite"/>

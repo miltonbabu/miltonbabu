@@ -130,7 +130,7 @@ def stats_svg(s: dict) -> str:
         "</defs>",
         f'<rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>',
         '<circle cx="120" cy="20" r="200" fill="url(#glow)"/>',
-        f'<text x="{pad}" y="46" font-family="\'Segoe UI\', Arial, sans-serif" font-size="22" font-weight="700" fill="#e2e8f0">GitHub Stats</text>',
+        f'<text x="{pad}" y="48" font-family="Georgia, \'Times New Roman\', serif" font-size="25" font-weight="700" font-style="italic" fill="#e2e8f0">GitHub Stats</text>',
         f'<text x="{pad}" y="66" font-family="Consolas, monospace" font-size="12.5" fill="#64748b">@{escape(LOGIN)} · across public repositories</text>',
         f'<rect x="{width - pad - 130}" y="34" width="130" height="24" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35"/>',
         f'<circle cx="{width - pad - 114}" cy="46" r="3.5" fill="#34d399"/>',
@@ -147,7 +147,7 @@ def stats_svg(s: dict) -> str:
                 f'<rect width="{tw}" height="{th}" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>',
                 f'<rect x="0" y="18" width="3" height="{th - 36}" rx="1.5" fill="{color}"/>',
                 f'<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">{escape(label)}</text>',
-                f'<text x="20" y="74" font-family="\'Segoe UI\', Arial, sans-serif" font-size="32" font-weight="700" fill="{color}">{escape(value)}</text>',
+                f'<text x="20" y="74" font-family="\'Trebuchet MS\', \'Gill Sans\', Verdana, sans-serif" font-size="31" font-weight="700" fill="{color}">{escape(value)}</text>',
                 "</g>",
             ]
         )
@@ -168,7 +168,7 @@ def langs_svg(langs: list[dict]) -> str:
         f'<clipPath id="bar"><rect x="{pad}" y="{bar_y}" width="{width - pad * 2}" height="14" rx="7"/></clipPath>',
         "</defs>",
         f'<rect x="0.75" y="0.75" width="{width - 1.5}" height="{height - 1.5}" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>',
-        f'<text x="{pad}" y="46" font-family="\'Segoe UI\', Arial, sans-serif" font-size="22" font-weight="700" fill="#e2e8f0">Most Used Languages</text>',
+        f'<text x="{pad}" y="48" font-family="Georgia, \'Times New Roman\', serif" font-size="25" font-weight="700" font-style="italic" fill="#e2e8f0">Most Used Languages</text>',
         f'<text x="{pad}" y="66" font-family="Consolas, monospace" font-size="12.5" fill="#64748b">by code size across public repositories</text>',
         f'<line x1="{pad}" y1="78" x2="{width - pad}" y2="78" stroke="#1e293b"/>',
         f'<rect x="{pad}" y="{bar_y}" width="{width - pad * 2}" height="14" rx="7" fill="#0f172a"/>',

@@ -4,29 +4,29 @@
 <clipPath id="bar"><rect x="28" y="92" width="844" height="14" rx="7"/></clipPath>
 </defs>
 <rect x="0.75" y="0.75" width="898.5" height="334.5" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
-<text x="28" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#e2e8f0">Most Used Languages</text>
+<text x="28" y="48" font-family="Georgia, 'Times New Roman', serif" font-size="25" font-weight="700" font-style="italic" fill="#e2e8f0">Most Used Languages</text>
 <text x="28" y="66" font-family="Consolas, monospace" font-size="12.5" fill="#64748b">by code size across public repositories</text>
 <line x1="28" y1="78" x2="872" y2="78" stroke="#1e293b"/>
 <rect x="28" y="92" width="844" height="14" rx="7" fill="#0f172a"/>
 <g clip-path="url(#bar)">
-<rect x="28.00" y="92" width="412.69" height="14" fill="#3178c6"/>
-<rect x="440.69" y="92" width="265.97" height="14" fill="#b07219"/>
-<rect x="706.66" y="92" width="137.02" height="14" fill="#3572A5"/>
-<rect x="843.68" y="92" width="15.56" height="14" fill="#336790"/>
-<rect x="859.24" y="92" width="10.34" height="14" fill="#663399"/>
-<rect x="869.58" y="92" width="2.00" height="14" fill="#384d54"/>
+<rect x="28.00" y="92" width="408.85" height="14" fill="#3178c6"/>
+<rect x="436.85" y="92" width="263.50" height="14" fill="#b07219"/>
+<rect x="700.35" y="92" width="143.59" height="14" fill="#3572A5"/>
+<rect x="843.95" y="92" width="15.41" height="14" fill="#336790"/>
+<rect x="859.36" y="92" width="10.25" height="14" fill="#663399"/>
+<rect x="869.61" y="92" width="2.00" height="14" fill="#384d54"/>
 </g>
 <circle cx="34" cy="134" r="5" fill="#3178c6"/>
 <text x="50" y="138" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">TypeScript</text>
-<text x="872" y="138" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">48.9%</text>
+<text x="872" y="138" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">48.4%</text>
 <line x1="28" y1="148" x2="872" y2="148" stroke="#1e293b" stroke-opacity="0.55"/>
 <circle cx="34" cy="164" r="5" fill="#b07219"/>
 <text x="50" y="168" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Java</text>
-<text x="872" y="168" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">31.5%</text>
+<text x="872" y="168" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">31.2%</text>
 <line x1="28" y1="178" x2="872" y2="178" stroke="#1e293b" stroke-opacity="0.55"/>
 <circle cx="34" cy="194" r="5" fill="#3572A5"/>
 <text x="50" y="198" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Python</text>
-<text x="872" y="198" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">16.2%</text>
+<text x="872" y="198" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">17.0%</text>
 <line x1="28" y1="208" x2="872" y2="208" stroke="#1e293b" stroke-opacity="0.55"/>
 <circle cx="34" cy="224" r="5" fill="#336790"/>
 <text x="50" y="228" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">PLpgSQL</text>
