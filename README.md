@@ -180,10 +180,6 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=miltonbabu&bg_color=0D1117&color=67e8f9&line=8b5cf6&point=22d3ee&area=true&area_color=8b5cf6&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution Activity Graph" />
-
-<br/><br/>
-
 <details>
   <summary><b>🐍 Watch my contributions get eaten by snakes</b></summary>
   <br/>
