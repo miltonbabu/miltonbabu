@@ -105,17 +105,6 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 ## <img src="https://img.shields.io/badge/-Featured%20Projects-0D1117?style=flat-square&logo=rocket&logoColor=22d3ee" alt="" /> &nbsp; `$ ls ./projects`
 
-<div align="center">
-  <a href="https://github.com/miltonbabu/graphcite">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=miltonbabu&repo=graphcite&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9" alt="GraphCite" />
-  </a>
-  <a href="https://github.com/miltonbabu/ncwu-stylehub">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=miltonbabu&repo=ncwu-stylehub&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9" alt="NCWU StyleHub" />
-  </a>
-</div>
-
-<br/>
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -171,12 +160,11 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=miltonbabu&show_icons=true&include_all_commits=true&hide_border=true&bg_color=0D1117&title_color=67e8f9&icon_color=a78bfa&text_color=c9d1d9&ring_color=8b5cf6" alt="GitHub Stats" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=miltonbabu&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=67e8f9&text_color=c9d1d9" alt="Top Languages" />
+<img width="100%" src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/stats.svg" alt="GitHub Stats" />
 
 <br/><br/>
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=miltonbabu&hide_border=true&background=0D1117&stroke=1e293b&ring=8b5cf6&fire=22d3ee&currStreakLabel=67e8f9&sideLabels=c9d1d9&dates=64748b&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" />
+<img width="100%" src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/langs.svg" alt="Most Used Languages" />
 
 <br/><br/>
 

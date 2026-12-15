@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="898" height="344" viewBox="0 0 898 344" fill="none" role="img" aria-label="GitHub Stats for miltonbabu">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="898" y2="344" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#050812"/><stop offset="0.55" stop-color="#0a0f26"/><stop offset="1" stop-color="#060a18"/></linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.35"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="0.75" y="0.75" width="896.5" height="342.5" rx="18" fill="url(#bg)" stroke="#1e293b" stroke-width="1.5"/>
+<circle cx="120" cy="20" r="200" fill="url(#glow)"/>
+<text x="28" y="46" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" fill="#e2e8f0">GitHub Stats</text>
+<text x="28" y="66" font-family="Consolas, monospace" font-size="12.5" fill="#64748b">@miltonbabu · across public repositories</text>
+<rect x="740" y="34" width="130" height="24" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.35"/>
+<circle cx="756" cy="46" r="3.5" fill="#34d399"/>
+<text x="766" y="50" font-family="Consolas, monospace" font-size="11" fill="#a5f3fc">auto-updated</text>
+<line x1="28" y1="78" x2="870" y2="78" stroke="#1e293b"/>
+<g transform="translate(28 92)">
+<rect width="270" height="104" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>
+<rect x="0" y="18" width="3" height="68" rx="1.5" fill="#67e8f9"/>
+<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">TOTAL COMMITS</text>
+<text x="20" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#67e8f9">63</text>
+</g>
+<g transform="translate(314 92)">
+<rect width="270" height="104" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>
+<rect x="0" y="18" width="3" height="68" rx="1.5" fill="#a78bfa"/>
+<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">PUBLIC REPOS</text>
+<text x="20" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#a78bfa">4</text>
+</g>
+<g transform="translate(600 92)">
+<rect width="270" height="104" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>
+<rect x="0" y="18" width="3" height="68" rx="1.5" fill="#fbbf24"/>
+<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">STARS EARNED</text>
+<text x="20" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#fbbf24">1</text>
+</g>
+<g transform="translate(28 212)">
+<rect width="270" height="104" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>
+<rect x="0" y="18" width="3" height="68" rx="1.5" fill="#34d399"/>
+<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">FOLLOWERS</text>
+<text x="20" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#34d399">3</text>
+</g>
+<g transform="translate(314 212)">
+<rect width="270" height="104" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>
+<rect x="0" y="18" width="3" height="68" rx="1.5" fill="#67e8f9"/>
+<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">LANGUAGES USED</text>
+<text x="20" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#67e8f9">7</text>
+</g>
+<g transform="translate(600 212)">
+<rect width="270" height="104" rx="12" fill="#0f172a" fill-opacity="0.72" stroke="#1e293b"/>
+<rect x="0" y="18" width="3" height="68" rx="1.5" fill="#a78bfa"/>
+<text x="20" y="34" font-family="Consolas, monospace" font-size="10.5" fill="#7c8aa0" letter-spacing="0.8">BUILDING SINCE</text>
+<text x="20" y="74" font-family="'Segoe UI', Arial, sans-serif" font-size="32" font-weight="700" fill="#a78bfa">2021</text>
+</g>
+</svg>
