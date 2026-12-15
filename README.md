@@ -168,10 +168,6 @@ My journey started with curiosity about how websites work and evolved into a pas
 
 <br/><br/>
 
-<img width="100%" src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/contributions.svg" alt="1,117 GitHub contributions in the last year" />
-
-<br/><br/>
-
 <details>
   <summary><b>🐍 Watch my contributions get eaten by snakes</b></summary>
   <br/>
