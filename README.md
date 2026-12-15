@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/banner.svg" alt="Md. Milton Babu — Full Stack Developer & AI Engineer" width="100%" />
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/banner-mobile.svg" />
+  <img src="https://raw.githubusercontent.com/miltonbabu/miltonbabu/main/assets/banner.svg" alt="Md. Milton Babu — Full Stack Developer & AI Engineer" width="100%" />
+</picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=67E8F9&center=true&vCenter=true&width=680&lines=Full+Stack+Developer;AI+Engineer+%7C+LLM+%26+RAG+Builder;CS+Student+%40+NCWU%2C+China;Turning+ideas+into+intelligent+products+%F0%9F%9A%80" alt="Typing roles" />
 
