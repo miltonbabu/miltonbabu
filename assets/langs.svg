@@ -9,34 +9,34 @@
 <line x1="28" y1="78" x2="872" y2="78" stroke="#1e293b"/>
 <rect x="28" y="92" width="844" height="14" rx="7" fill="#0f172a"/>
 <g clip-path="url(#bar)">
-<rect x="28.00" y="92" width="409.11" height="14" fill="#3178c6"/>
-<rect x="437.11" y="92" width="263.66" height="14" fill="#b07219"/>
-<rect x="700.77" y="92" width="143.76" height="14" fill="#3572A5"/>
-<rect x="844.53" y="92" width="15.42" height="14" fill="#336790"/>
-<rect x="859.95" y="92" width="10.25" height="14" fill="#663399"/>
-<rect x="870.20" y="92" width="2.00" height="14" fill="#384d54"/>
+<rect x="28.00" y="92" width="314.28" height="14" fill="#3572A5"/>
+<rect x="342.28" y="92" width="309.49" height="14" fill="#3178c6"/>
+<rect x="651.76" y="92" width="199.46" height="14" fill="#b07219"/>
+<rect x="851.22" y="92" width="11.67" height="14" fill="#336790"/>
+<rect x="862.88" y="92" width="7.76" height="14" fill="#663399"/>
+<rect x="870.64" y="92" width="2.00" height="14" fill="#384d54"/>
 </g>
-<circle cx="34" cy="134" r="5" fill="#3178c6"/>
-<text x="50" y="138" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">TypeScript</text>
-<text x="872" y="138" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">48.5%</text>
+<circle cx="34" cy="134" r="5" fill="#3572A5"/>
+<text x="50" y="138" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Python</text>
+<text x="872" y="138" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">37.2%</text>
 <line x1="28" y1="148" x2="872" y2="148" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="164" r="5" fill="#b07219"/>
-<text x="50" y="168" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Java</text>
-<text x="872" y="168" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">31.2%</text>
+<circle cx="34" cy="164" r="5" fill="#3178c6"/>
+<text x="50" y="168" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">TypeScript</text>
+<text x="872" y="168" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">36.7%</text>
 <line x1="28" y1="178" x2="872" y2="178" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="194" r="5" fill="#3572A5"/>
-<text x="50" y="198" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Python</text>
-<text x="872" y="198" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">17.0%</text>
+<circle cx="34" cy="194" r="5" fill="#b07219"/>
+<text x="50" y="198" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Java</text>
+<text x="872" y="198" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">23.6%</text>
 <line x1="28" y1="208" x2="872" y2="208" stroke="#1e293b" stroke-opacity="0.55"/>
 <circle cx="34" cy="224" r="5" fill="#336790"/>
 <text x="50" y="228" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">PLpgSQL</text>
-<text x="872" y="228" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">1.8%</text>
+<text x="872" y="228" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">1.4%</text>
 <line x1="28" y1="238" x2="872" y2="238" stroke="#1e293b" stroke-opacity="0.55"/>
 <circle cx="34" cy="254" r="5" fill="#663399"/>
 <text x="50" y="258" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">CSS</text>
-<text x="872" y="258" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">1.2%</text>
+<text x="872" y="258" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">0.9%</text>
 <line x1="28" y1="268" x2="872" y2="268" stroke="#1e293b" stroke-opacity="0.55"/>
 <circle cx="34" cy="284" r="5" fill="#384d54"/>
 <text x="50" y="288" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Dockerfile</text>
-<text x="872" y="288" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">0.2%</text>
+<text x="872" y="288" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">0.1%</text>
 </svg>
