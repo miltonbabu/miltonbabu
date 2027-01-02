@@ -9,34 +9,34 @@
 <line x1="28" y1="78" x2="872" y2="78" stroke="#1e293b"/>
 <rect x="28" y="92" width="844" height="14" rx="7" fill="#0f172a"/>
 <g clip-path="url(#bar)">
-<rect x="28.00" y="92" width="407.21" height="14" fill="#3178c6"/>
-<rect x="435.21" y="92" width="189.76" height="14" fill="#336790"/>
-<rect x="624.97" y="92" width="141.28" height="14" fill="#DA5B0B"/>
-<rect x="766.25" y="92" width="29.40" height="14" fill="#3572A5"/>
-<rect x="795.65" y="92" width="27.24" height="14" fill="#e34c26"/>
-<rect x="822.89" y="92" width="20.20" height="14" fill="#f1e05a"/>
+<rect x="28.00" y="92" width="515.68" height="14" fill="#DA5B0B"/>
+<rect x="543.68" y="92" width="144.87" height="14" fill="#3178c6"/>
+<rect x="688.55" y="92" width="107.32" height="14" fill="#3572A5"/>
+<rect x="795.87" y="92" width="68.11" height="14" fill="#b07219"/>
+<rect x="863.98" y="92" width="3.98" height="14" fill="#336790"/>
+<rect x="867.96" y="92" width="3.43" height="14" fill="#663399"/>
 </g>
-<circle cx="34" cy="134" r="5" fill="#3178c6"/>
-<text x="50" y="138" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">TypeScript</text>
-<text x="872" y="138" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">48.2%</text>
+<circle cx="34" cy="134" r="5" fill="#DA5B0B"/>
+<text x="50" y="138" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Jupyter Notebook</text>
+<text x="872" y="138" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">61.1%</text>
 <line x1="28" y1="148" x2="872" y2="148" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="164" r="5" fill="#336790"/>
-<text x="50" y="168" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">PLpgSQL</text>
-<text x="872" y="168" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">22.5%</text>
+<circle cx="34" cy="164" r="5" fill="#3178c6"/>
+<text x="50" y="168" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">TypeScript</text>
+<text x="872" y="168" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">17.2%</text>
 <line x1="28" y1="178" x2="872" y2="178" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="194" r="5" fill="#DA5B0B"/>
-<text x="50" y="198" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Jupyter Notebook</text>
-<text x="872" y="198" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">16.7%</text>
+<circle cx="34" cy="194" r="5" fill="#3572A5"/>
+<text x="50" y="198" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Python</text>
+<text x="872" y="198" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">12.7%</text>
 <line x1="28" y1="208" x2="872" y2="208" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="224" r="5" fill="#3572A5"/>
-<text x="50" y="228" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Python</text>
-<text x="872" y="228" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">3.5%</text>
+<circle cx="34" cy="224" r="5" fill="#b07219"/>
+<text x="50" y="228" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">Java</text>
+<text x="872" y="228" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">8.1%</text>
 <line x1="28" y1="238" x2="872" y2="238" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="254" r="5" fill="#e34c26"/>
-<text x="50" y="258" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">HTML</text>
-<text x="872" y="258" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">3.2%</text>
+<circle cx="34" cy="254" r="5" fill="#336790"/>
+<text x="50" y="258" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">PLpgSQL</text>
+<text x="872" y="258" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">0.5%</text>
 <line x1="28" y1="268" x2="872" y2="268" stroke="#1e293b" stroke-opacity="0.55"/>
-<circle cx="34" cy="284" r="5" fill="#f1e05a"/>
-<text x="50" y="288" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">JavaScript</text>
-<text x="872" y="288" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">2.4%</text>
+<circle cx="34" cy="284" r="5" fill="#663399"/>
+<text x="50" y="288" font-family="Consolas, monospace" font-size="13.5" fill="#c9d1d9">CSS</text>
+<text x="872" y="288" text-anchor="end" font-family="Consolas, monospace" font-size="13.5" fill="#67e8f9">0.4%</text>
 </svg>
